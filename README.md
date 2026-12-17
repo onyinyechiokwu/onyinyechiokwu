@@ -4,7 +4,7 @@
 
 I design practical automation — workflows, AI assistants and integrations — that takes repetitive work out of the working day.
 
-🌐 **Portfolio website:** https://onyinyechiokwu22-ship-it.github.io
+🌐 **Portfolio website:** https://onyinyechiokwu.github.io
 
 ## Primary division — AI Automation & Digital Solutions
 
@@ -17,8 +17,8 @@ I design practical automation — workflows, AI assistants and integrations — 
 
 ## Featured projects
 
-- **[Clinic Appointment Schedule Form](https://github.com/onyinyechiokwu22-ship-it/clinic-appointment-schedule-form)** — booking form → Gmail confirmation → Google Sheets record. *(Completed)*
-- **[NUTON Support Chatbot](https://github.com/onyinyechiokwu22-ship-it/nuton-support-chatbot)** — AI Agent support chatbot with chat trigger, language model and memory. *(Project / concept)*
+- **[Clinic Appointment Schedule Form](https://github.com/onyinyechiokwu/clinic-appointment-schedule-form)** — booking form → Gmail confirmation → Google Sheets record. *(Completed)*
+- **[NUTON Support Chatbot](https://github.com/onyinyechiokwu/nuton-support-chatbot)** — AI Agent support chatbot with chat trigger, language model and memory. *(Project / concept)*
 
 ## Secondary division — Media & Development
 
